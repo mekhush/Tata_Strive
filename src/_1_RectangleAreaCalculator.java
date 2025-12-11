@@ -35,12 +35,7 @@ public class _1_RectangleAreaCalculator {
     public static void main(String[] args) {
         Rec rect1 = new Rec();
 
-        rect1.setLength(5.0);
-        rect1.setWidth(3.0);
-        System.out.println("First input of Length : " +rect1.getLength() );
-        System.out.println("First input of Width : " +rect1.getWidth() );
-        System.out.println("The Area of Rectangle is : "+rect1.calculateArea());
-        System.out.println();
+
         rect1.setLength(7.0);
         rect1.setWidth(-2.0);
         System.out.println("Second input of Length : " +rect1.getLength() );
